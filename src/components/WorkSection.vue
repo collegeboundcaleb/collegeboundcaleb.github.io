@@ -7,8 +7,8 @@ import PhotoSlot from './PhotoSlot.vue'
   <section id="work" class="section wrap">
     <header class="section-head">
       <span class="number">01</span>
-      <h2>Selected work</h2>
-      <p>Software for club officers, drivers and nursing students.</p>
+      <h2>Project work</h2>
+      <p>Full-stack and AI applications for campus organizations, public information and healthcare training.</p>
     </header>
 
     <article v-for="project in projects" :key="project.title" v-reveal class="story">
@@ -26,8 +26,7 @@ import PhotoSlot from './PhotoSlot.vue'
           <span class="status">{{ project.status }}</span>
           {{ project.meta }}
         </p>
-        <h3>{{ project.headline }}</h3>
-        <p class="title">{{ project.title }}</p>
+        <h3>{{ project.title }}</h3>
         <p class="summary">{{ project.summary }}</p>
         <ul class="points">
           <li v-for="point in project.points" :key="point">{{ point }}</li>
@@ -35,15 +34,18 @@ import PhotoSlot from './PhotoSlot.vue'
         <ul class="tags" aria-label="Technologies">
           <li v-for="tech in project.tech" :key="tech">{{ tech }}</li>
         </ul>
-        <a
-          v-if="project.link"
-          class="text-link"
-          :href="project.link.href"
-          target="_blank"
-          rel="noopener"
-        >
-          {{ project.link.label }} ↗
-        </a>
+        <div v-if="project.links" class="project-links">
+          <a
+            v-for="link in project.links"
+            :key="link.href"
+            class="text-link"
+            :href="link.href"
+            target="_blank"
+            rel="noopener"
+          >
+            {{ link.label }} ↗
+          </a>
+        </div>
       </div>
     </article>
   </section>
@@ -89,10 +91,6 @@ h3 {
   line-height: 1.08;
 }
 
-.title {
-  font-weight: 600;
-}
-
 .summary {
   margin-block: 0.75rem;
   color: var(--muted);
@@ -100,6 +98,13 @@ h3 {
 
 .points {
   margin-bottom: 1.5rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
 }
 
 @media (max-width: 820px) {

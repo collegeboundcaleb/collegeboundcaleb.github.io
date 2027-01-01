@@ -8,7 +8,7 @@ import PhotoSlot from './PhotoSlot.vue'
     <header class="section-head">
       <span class="number">02</span>
       <h2>Experience</h2>
-      <p>Enterprise engineering, XR research and a student organization of my own.</p>
+      <p>Enterprise software, applied XR research and student leadership.</p>
     </header>
 
     <article v-for="job in experience" :key="job.company" v-reveal class="job">
@@ -35,8 +35,8 @@ import PhotoSlot from './PhotoSlot.vue'
         <p class="role-name">Founder &amp; President</p>
         <ul class="points">
           <li>
-            Founded and direct a Registered Student Organization of 10+ student developers building
-            extended reality projects.
+            Founded and lead a Registered Student Organization of 10+ student developers building
+            extended-reality projects.
           </li>
           <li>
             Architect and lead hands-on workshops on XR marker tracking, 3D modeling in Blender and

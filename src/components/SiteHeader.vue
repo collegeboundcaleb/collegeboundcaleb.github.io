@@ -12,7 +12,7 @@ const links = [
 </script>
 
 <template>
-  <header class="header" @keydown.esc="open = false">
+  <header id="top" class="header" @keydown.esc="open = false">
     <div class="wrap bar">
       <a class="brand" href="#top" @click="open = false">{{ profile.name }}</a>
 
@@ -41,7 +41,7 @@ const links = [
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgb(245 241 232 / 0.92);
+  background: rgb(238 242 248 / 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--ink);
 }

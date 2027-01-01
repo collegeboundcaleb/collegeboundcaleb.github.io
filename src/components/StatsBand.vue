@@ -50,7 +50,7 @@ small {
 dd {
   margin-top: 0.85rem;
   font-size: 0.93rem;
-  color: #cfc9bd;
+  color: #c7d2e3;
 }
 
 @media (max-width: 820px) {

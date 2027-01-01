@@ -16,11 +16,11 @@ const rows = [
   <section class="rebuild">
     <div class="wrap">
       <header v-reveal class="head">
-        <h2>From COBOL to Vue, <em>in one drag.</em></h2>
+        <h2>Legacy systems rebuilt <em>for web access.</em></h2>
         <p>
-          This is the kind of work I do at ArcBest: replacing keystroke-by-keystroke legacy screens
-          with web tools people can move through quickly. One of those rebuilds saves about 150 hours
-          a year.
+          At ArcBest, I replace legacy terminal screens with web applications that reduce manual
+          steps and make data easier to review. One rebuild is estimated to save business users about
+          150 hours each year.
         </p>
       </header>
 
@@ -79,7 +79,7 @@ const rows = [
           />
         </div>
         <figcaption>
-          Drag to compare. An illustration with made-up data, not ArcBest’s actual screens.
+          Interactive comparison using sample data, not ArcBest’s actual screens.
         </figcaption>
       </figure>
     </div>

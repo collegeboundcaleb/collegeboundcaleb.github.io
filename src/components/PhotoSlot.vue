@@ -50,6 +50,19 @@ img {
   transform: scale(1.03);
 }
 
+.photo-canine-rag {
+  background: #fff;
+}
+
+.photo-canine-rag img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.photo-canine-rag:hover img {
+  transform: scale(1.01);
+}
+
 .photo-xr-simulation img {
   object-position: center 34%;
 }

@@ -9,21 +9,20 @@ const headshot = findPhoto('headshot')
   <section class="hero wrap">
     <div class="copy">
       <p class="kicker">
-        <span class="dot" aria-hidden="true"></span>
-        Graduating May 2027 · Open to full-time opportunities
+        Software engineer · Graduating May 2027
       </p>
 
       <h1>
-        I turn slow, old workflows into software people <em>actually like using.</em>
+        Full-stack engineering for <em>complex workflows.</em>
       </h1>
 
       <p class="lede">
-        I’m Caleb, a full-stack software engineer working in C#, .NET, Vue and TypeScript. I build at
-        ArcBest while finishing an Honors B.S. in Computer Science at the University of Arkansas.
+        I’m Caleb, a full-stack engineer working in C#, .NET, Vue and TypeScript. At ArcBest and in
+        applied research, I build software around operational requirements and user workflows.
       </p>
 
       <div class="actions">
-        <a class="button" href="#work">See my work</a>
+        <a class="button" href="#work">View projects</a>
         <a class="button button-ghost" :href="profile.resume" download>Download resume</a>
       </div>
     </div>
@@ -44,7 +43,7 @@ const headshot = findPhoto('headshot')
           <path id="ring" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0" />
         </defs>
         <text>
-          <textPath href="#ring" textLength="462">OPEN TO WORK • MAY 2027 • SOFTWARE •</textPath>
+          <textPath href="#ring" textLength="462">AVAILABLE MAY 2027 • SOFTWARE ENGINEER •</textPath>
         </text>
         <text class="star" x="100" y="118" text-anchor="middle">✳</text>
       </svg>
@@ -70,14 +69,6 @@ const headshot = findPhoto('headshot')
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-}
-
-.dot {
-  flex: none;
-  width: 0.6rem;
-  height: 0.6rem;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 h1 {

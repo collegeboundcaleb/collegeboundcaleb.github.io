@@ -26,9 +26,9 @@ const labels = { idle: 'Copy email', copied: 'Copied ✓', failed: 'Copy failed'
   <footer id="contact" class="contact">
     <div class="wrap">
       <p class="eyebrow">04 · Contact</p>
-      <h2>Hiring for 2027? <em>Let’s talk.</em></h2>
+      <h2>Full-time opportunities. <em>May 2027.</em></h2>
       <p class="lede">
-        I’m looking for a full-time software engineering role beginning after my graduation in May
+        I’m available for full-time software engineering roles beginning after graduation in May
         2027.
       </p>
 
@@ -85,7 +85,7 @@ em {
 
 .lede {
   max-width: 32rem;
-  color: #cfc9bd;
+  color: #c7d2e3;
   font-size: 1.1rem;
 }
 
@@ -124,6 +124,6 @@ em {
   padding-block: 1.75rem;
   border-top: 1px solid rgb(255 255 255 / 0.18);
   font-size: 0.85rem;
-  color: #cfc9bd;
+  color: #c7d2e3;
 }
 </style>

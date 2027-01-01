@@ -9,8 +9,8 @@ const photo = findPhoto('about')
   <section id="about" class="section wrap">
     <header class="section-head">
       <span class="number">03</span>
-      <h2>Why hire me</h2>
-      <p>What you get on day one.</p>
+      <h2>About me</h2>
+      <p>My experience beyond the project list.</p>
     </header>
 
     <div class="intro">
@@ -45,7 +45,7 @@ const photo = findPhoto('about')
       </div>
 
       <div>
-        <h3>Toolkit</h3>
+        <h3>Technical toolkit</h3>
         <div v-for="skill in skills" :key="skill.group" class="skill">
           <h4>{{ skill.group }}</h4>
           <ul class="tags">

@@ -1,13 +1,13 @@
 :root {
-  --paper: #f5f1e8;
-  --paper-2: #ebe5d8;
-  --ink: #171614;
-  --muted: #57524a;
-  --rule: #d3cbba;
-  --accent: #bd3414;
-  --accent-bright: #ff7a54;
+  --paper: #eef2f8;
+  --paper-2: #dce5f0;
+  --ink: #0b1830;
+  --muted: #4c5c73;
+  --rule: #b9c6d7;
+  --accent: #234f9d;
+  --accent-bright: #d6ad4b;
   --serif: 'Fraunces Variable', Georgia, serif;
-  --sans: 'Inter Variable', system-ui, sans-serif;
+  --sans: 'Source Sans 3 Variable', 'Segoe UI', sans-serif;
 }
 
 *,
@@ -74,7 +74,7 @@ a {
 }
 
 .section-head .number {
-  font: italic 400 1.25rem var(--serif);
+  font: 600 1rem var(--sans);
   color: var(--accent);
 }
 
